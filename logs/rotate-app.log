@@ -1,0 +1,15 @@
+2025-11-16 23:10:45,823 : FastAPI-LOGGING - INFO - main.py:read_root: 15 - Root endpoint accessed
+2025-11-16 23:10:45,823 : FastAPI-LOGGING - DEBUG - main.py:read_root: 16 - Current data state: {'name': 'More Data', 'value': 7}
+2025-11-16 23:10:45,825 : FastAPI-LOGGING - WARNING - main.py:read_root: 17 - This is a sample warning log
+2025-11-16 23:10:47,777 : FastAPI-LOGGING - INFO - main.py:read_root: 15 - Root endpoint accessed
+2025-11-16 23:10:47,778 : FastAPI-LOGGING - DEBUG - main.py:read_root: 16 - Current data state: {'name': 'More Data', 'value': 7}
+2025-11-16 23:10:47,778 : FastAPI-LOGGING - WARNING - main.py:read_root: 17 - This is a sample warning log
+2025-11-16 23:11:17,859 : FastAPI-LOGGING - INFO - main.py:read_root: 15 - Root endpoint accessed
+2025-11-16 23:11:17,859 : FastAPI-LOGGING - DEBUG - main.py:read_root: 16 - Current data state: {'name': 'More Data', 'value': 7}
+2025-11-16 23:11:17,859 : FastAPI-LOGGING - WARNING - main.py:read_root: 17 - This is a sample warning log
+2025-11-16 23:22:17,434 : FastAPI-LOGGING - INFO - main.py:read_root: 15 - Root endpoint accessed
+2025-11-16 23:22:17,434 : FastAPI-LOGGING - DEBUG - main.py:read_root: 16 - Current data state: {'name': 'More Data', 'value': 7}
+2025-11-16 23:22:17,434 : FastAPI-LOGGING - WARNING - main.py:read_root: 17 - This is a sample warning log
+2025-11-16 23:22:18,192 : FastAPI-LOGGING - INFO - main.py:read_root: 15 - Root endpoint accessed
+2025-11-16 23:22:18,192 : FastAPI-LOGGING - DEBUG - main.py:read_root: 16 - Current data state: {'name': 'More Data', 'value': 7}
+2025-11-16 23:22:18,193 : FastAPI-LOGGING - WARNING - main.py:read_root: 17 - This is a sample warning log
