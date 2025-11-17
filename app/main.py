@@ -1,5 +1,7 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from core.log_config import logger
+from core.errors import validation_exception_handler
+from fastapi.exceptions import RequestValidationError
 
 app = FastAPI(
     title="My FastAPI Application",
@@ -7,15 +9,24 @@ app = FastAPI(
     description="This is a sample FastAPI application.",
 )
 
-data = {"name": "More Data", "value": 7}
+data = {"id": 1, "name": "More Data", "value": 7}
+
+app.add_exception_handler(RequestValidationError, validation_exception_handler)
 
 
 @app.get("/")
-async def read_root():
-    logger.info("Root endpoint accessed")
+async def read_root(request: Request):
+    logger.info(request.url_for("read_root"))
+    return data
+
+
+@app.get("/single_item/{id}")
+async def get_single_item(id: int, request: Request):
+    logger.info(request.url_for("get_single_item", id=id))
     logger.debug(f"Current data state: {data}")
-    logger.warning("This is a sample warning log")
-    return {"message": "Wlcome to the FastAPI application!"}
+    if id != data["id"]:
+        return {"error": "Item not found"}
+    return data
 
 
 @app.post("/items/")
